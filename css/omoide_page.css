@@ -29,3 +29,26 @@
 .page-con {
     margin: 0px;
 }
+
+.page-con-attention {
+    margin: 0px;
+    color: rgb(239, 172, 185);
+    font-weight: bold;
+}
+
+.page-subtitle {
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.page-h1 {
+    margin: 0px;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.page-h2 {
+    margin: 0px;
+    font-weight: bold;
+    font-size: 25px;
+}
